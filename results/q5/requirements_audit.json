@@ -1,0 +1,32 @@
+[
+  {
+    "scale_factor": 0.01,
+    "original_grouped_q5_sum_matches": true,
+    "explicit_fk_completion_matches": true,
+    "join_rows": 103,
+    "original_nation_groups": 5,
+    "lp_thresholds": 26,
+    "checked_experiment_cells": 24,
+    "raw_draws": 4800
+  },
+  {
+    "scale_factor": 0.1,
+    "original_grouped_q5_sum_matches": true,
+    "explicit_fk_completion_matches": true,
+    "join_rows": 865,
+    "original_nation_groups": 5,
+    "lp_thresholds": 26,
+    "checked_experiment_cells": 24,
+    "raw_draws": 4800
+  },
+  {
+    "scale_factor": 1.0,
+    "original_grouped_q5_sum_matches": true,
+    "explicit_fk_completion_matches": true,
+    "join_rows": 7243,
+    "original_nation_groups": 5,
+    "lp_thresholds": 26,
+    "checked_experiment_cells": 24,
+    "raw_draws": 4800
+  }
+]

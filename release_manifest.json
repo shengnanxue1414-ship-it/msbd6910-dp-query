@@ -1,0 +1,27 @@
+{
+  "source_files": {
+    "configs/default.json": "e8f48edfe62c537cd8a8ec2d64a84d9e3fa1e212da20c92f6a9dc4087aadd7a0",
+    "configs/shifted_inverse.json": "77b85037f021c08c0f5b35c678a07ca2983c7779406a907a840a3d9ba9f725d3",
+    "scripts/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "scripts/audit_requirements.py": "58c868786477fc5bb2401df0c300ae5f0e5a4f75363b718ecf468d35e7cae07d",
+    "scripts/audit_shifted.py": "3640f0768f2095f47618822e3621c2cfcca0d1d9a1a71802a2c4ef3abe974a27",
+    "scripts/generate_data.py": "33377b1f19d1d5c7300520b6d0decb5d2e8781ff4d10133016f9c4934ba9641d",
+    "scripts/run_experiments.py": "7d4016256567e18c8f54335c1742304be3f48610b9bddc9dbed12b1071ef3571",
+    "scripts/run_shifted_experiments.py": "55311feb6ce6ca4c97e2490578c6e4a206edd2091f120d1ed8fcb37eb1e5c3a2",
+    "sql/q5_join.sql": "4d23553b9114341e76b2fe7913369228e9865ba5df3e8e0e8fe601e9c8be99c5",
+    "src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/database.py": "97a5fc596c1625db91f57411ca456d1f6413567313207a6fbfb8b4d591ef2856",
+    "src/mechanisms.py": "ef0416509f239decf86e410274b48ffa51bc16289abeb76b19004a9066cfb969",
+    "src/shifted_inverse.py": "d49499887ec7477c34c3740995baafea96b60026ee038415965d41e721a3c17a",
+    "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/test_mechanisms.py": "e1a8354ac546cb3efab155d10d61fdc7b5770c9bceb981f72428c2068cab2319",
+    "tests/test_shifted_inverse.py": "33f25dc9b279493eb0809223b1ac40e44d1047704cbb6d2eb33b86b01cdfcc4d"
+  },
+  "validation": {
+    "unit_tests_passed": 13,
+    "fresh_sf_0_01_generation_loading_and_main_experiment": "passed",
+    "original_main_draws": 14400,
+    "original_extension_draws": 24000
+  },
+  "release_note": "External TPCH_DBGEN_DIR support added to generator and loader; mechanism and query logic unchanged."
+}

@@ -1,0 +1,8 @@
+.venv*/
+__pycache__/
+*.py[cod]
+data/
+build/
+.DS_Store
+TPC-H V3.0.1/
+results/smoke/

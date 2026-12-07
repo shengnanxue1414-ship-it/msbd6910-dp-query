@@ -1,0 +1,40 @@
+{
+  "checks": [
+    {
+      "scale_factor": 0.01,
+      "targets_units": {
+        "SUM": 33910429114,
+        "MAX": 792519552,
+        "MIN": 17452308,
+        "MEDIAN": 292425728
+      },
+      "summary_cells_verified": 40,
+      "raw_outputs_verified": 8000
+    },
+    {
+      "scale_factor": 0.1,
+      "targets_units": {
+        "SUM": 302766176762,
+        "MAX": 886493088,
+        "MIN": 9053088,
+        "MEDIAN": 345759216
+      },
+      "summary_cells_verified": 40,
+      "raw_outputs_verified": 8000
+    },
+    {
+      "scale_factor": 1.0,
+      "targets_units": {
+        "SUM": 2619673101186,
+        "MAX": 1004490200,
+        "MIN": 9070000,
+        "MEDIAN": 344544780
+      },
+      "summary_cells_verified": 40,
+      "raw_outputs_verified": 8000
+    }
+  ],
+  "total_cells": 120,
+  "total_draws": 24000,
+  "passed": true
+}

@@ -1,0 +1,14 @@
+{
+  "privacy_unit": "Customer only (ell=1)",
+  "scale_factors": [0.01, 0.1, 1.0],
+  "epsilons": [0.1, 0.2, 0.5, 1, 2, 4, 8, 16],
+  "beta": 0.1,
+  "repetitions": 200,
+  "seed": 691022,
+  "money_units_per_dollar": 10000,
+  "value_domain_units": 4294967296,
+  "sum_domain_units": 1125899906842624,
+  "count_domain": 16777216,
+  "r2t_delta_dollars": 67108864,
+  "query": {"region": "ASIA", "start_date": "1994-01-01", "end_date": "1995-01-01"}
+}

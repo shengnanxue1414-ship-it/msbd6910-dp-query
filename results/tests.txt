@@ -1,0 +1,7 @@
+Validation of release source
+
+python -m unittest discover -s tests -v
+Ran 13 tests: OK
+
+Fresh SF=0.01 dbgen compilation, generation, SQLite loading and main experiment: passed.
+Full saved main and extension audits are recorded in their audit JSON files.

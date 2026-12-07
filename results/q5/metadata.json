@@ -1,0 +1,95 @@
+[
+  {
+    "join_seconds": 0.012992957999999888,
+    "join_rows": 103,
+    "true_answer_units": 33910429114,
+    "true_answer_dollars": 3391042.9114,
+    "sql_sum_verified": true,
+    "decimal_sum_verified": true,
+    "scale_factor": 0.01,
+    "load_seconds": 0.20997620900000058,
+    "base_row_counts": {
+      "customer": 1500,
+      "supplier": 100,
+      "orders": 15000,
+      "lineitem": 60175
+    },
+    "private_entities": 98,
+    "max_entity_contribution": 299207.8865,
+    "lp_grid_seconds": 0.011224790000002649,
+    "fixed_lp_seconds": 0.0004668750000007549,
+    "large_tau_recovery_verified": true,
+    "per_epsilon_sampling_seconds": {
+      "0.1": 0.0002249169999997136,
+      "0.2": 0.0001295829999996556,
+      "0.5": 0.00010758399999932777,
+      "1": 0.00010616600000012966,
+      "2": 0.00011637500000016843,
+      "4": 0.00010879099999971942,
+      "8": 0.00011437499999988887,
+      "16": 0.00010883400000061272
+    }
+  },
+  {
+    "join_seconds": 0.18408000000000158,
+    "join_rows": 865,
+    "true_answer_units": 302766176762,
+    "true_answer_dollars": 30276617.6762,
+    "sql_sum_verified": true,
+    "decimal_sum_verified": true,
+    "scale_factor": 0.1,
+    "load_seconds": 2.4339955829999997,
+    "base_row_counts": {
+      "customer": 15000,
+      "supplier": 1000,
+      "orders": 150000,
+      "lineitem": 600572
+    },
+    "private_entities": 877,
+    "max_entity_contribution": 362833.6038,
+    "lp_grid_seconds": 0.041381997000000226,
+    "fixed_lp_seconds": 0.0014387080000002328,
+    "large_tau_recovery_verified": true,
+    "per_epsilon_sampling_seconds": {
+      "0.1": 0.0001676249999995605,
+      "0.2": 0.00012587500000016405,
+      "0.5": 0.00012504200000051924,
+      "1": 0.00011741700000023059,
+      "2": 0.00011662499999864906,
+      "4": 0.00011500000000097543,
+      "8": 0.0001150840000008202,
+      "16": 0.00011595800000030465
+    }
+  },
+  {
+    "join_seconds": 2.383357416999999,
+    "join_rows": 7243,
+    "true_answer_units": 2619673101186,
+    "true_answer_dollars": 261967310.1186,
+    "sql_sum_verified": true,
+    "decimal_sum_verified": true,
+    "scale_factor": 1.0,
+    "load_seconds": 28.102407417,
+    "base_row_counts": {
+      "customer": 150000,
+      "supplier": 10000,
+      "orders": 1500000,
+      "lineitem": 6001215
+    },
+    "private_entities": 7506,
+    "max_entity_contribution": 479344.8622,
+    "lp_grid_seconds": 0.4225082499999786,
+    "fixed_lp_seconds": 0.014223999999998682,
+    "large_tau_recovery_verified": true,
+    "per_epsilon_sampling_seconds": {
+      "0.1": 0.00018133300000044983,
+      "0.2": 0.00012287499999530382,
+      "0.5": 0.00011866599999876826,
+      "1": 0.00011991699999924776,
+      "2": 0.0001462080000038668,
+      "4": 0.00013037499999768443,
+      "8": 0.00012087500000035334,
+      "16": 0.00011916599999750588
+    }
+  }
+]

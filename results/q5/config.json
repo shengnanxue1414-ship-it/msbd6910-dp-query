@@ -1,0 +1,27 @@
+{
+  "query": {
+    "region": "ASIA",
+    "start_date": "1994-01-01",
+    "end_date": "1995-01-01"
+  },
+  "scale_factors": [
+    0.01,
+    0.1,
+    1.0
+  ],
+  "epsilons": [
+    0.1,
+    0.2,
+    0.5,
+    1,
+    2,
+    4,
+    8,
+    16
+  ],
+  "delta_bound_dollars": 67108864,
+  "beta": 0.1,
+  "fixed_tau_dollars": 65536,
+  "repetitions": 200,
+  "seed": 6910
+}

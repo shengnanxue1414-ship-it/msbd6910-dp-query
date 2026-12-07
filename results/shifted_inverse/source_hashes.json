@@ -1,0 +1,8 @@
+{
+  "src/shifted_inverse.py": "d49499887ec7477c34c3740995baafea96b60026ee038415965d41e721a3c17a",
+  "scripts/run_shifted_experiments.py": "55311feb6ce6ca4c97e2490578c6e4a206edd2091f120d1ed8fcb37eb1e5c3a2",
+  "configs/shifted_inverse.json": "77b85037f021c08c0f5b35c678a07ca2983c7779406a907a840a3d9ba9f725d3",
+  "sql/q5_join.sql": "4d23553b9114341e76b2fe7913369228e9865ba5df3e8e0e8fe601e9c8be99c5",
+  "tests/test_shifted_inverse.py": "33f25dc9b279493eb0809223b1ac40e44d1047704cbb6d2eb33b86b01cdfcc4d",
+  "scripts/audit_shifted.py": "3640f0768f2095f47618822e3621c2cfcca0d1d9a1a71802a2c4ef3abe974a27"
+}
